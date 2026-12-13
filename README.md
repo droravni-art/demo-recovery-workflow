@@ -23,6 +23,11 @@ No build step or dependencies are required.
 
 This is a front-end workflow prototype. It does **not** send email/SMS, connect to a CRM or calendar, or sync data between users. Production integrations require approved credentials and backend services. See [Integrations](docs/integrations.md) and [Automation rules](docs/automation-rules.md).
 
+## Visual workflow and shareable playbook
+
+- [Open the interactive HTML workflow map](workflow.html)
+- [Share the Markdown playbook](docs/demo-recovery-workflow.md)
+
 ## Workflow
 
 1. A cancelled or missed demo enters recovery.
